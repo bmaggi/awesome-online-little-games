@@ -22,6 +22,7 @@ List of awesome games playable online in less than 30 min
 |Wiki Race|https://wiki-race.com/|1-*|
 |Curvytron 2|https://curvytron2.com/|1-*|
 |TimeGuessr|https://timeguessr.com/|1-*|
+|CheckersClub|https://checkersclub.com/|2|
 
 # Solo player
 | Game          | Url           |
