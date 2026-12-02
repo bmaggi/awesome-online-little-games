@@ -29,3 +29,7 @@ List of awesome games playable online in less than 30 min
 |Timeline| https://wikitrivia.tomjwatson.com/|
 |Which is AI ? |https://www.whichisai.com/|
 |Which face is real ? | https://www.whichfaceisreal.com |
+|Warship Workshop|https://antgames.ai/play/warship-workshop/|
+|Bridge Stress Test|https://antgames.ai/play/bridge-stress-test/|
+|Scarecrow Smasher|https://antgames.ai/play/scarecrow-smasher/|
+|Star Against the Dark|https://antgames.ai/play/star-against-the-dark/|
