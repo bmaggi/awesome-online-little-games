@@ -23,6 +23,8 @@ List of awesome games playable online in less than 30 min
 |Curvytron 2|https://curvytron2.com/|1-*|
 |TimeGuessr|https://timeguessr.com/|1-*|
 
+|HiddenO|https://www.hiddeno.com/en|3-12|
+
 # Solo player
 | Game          | Url           |
 | ------------- | ------------- | 
