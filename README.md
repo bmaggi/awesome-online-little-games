@@ -27,5 +27,6 @@ List of awesome games playable online in less than 30 min
 | Game          | Url           |
 | ------------- | ------------- | 
 |Timeline| https://wikitrivia.tomjwatson.com/|
+|Paper Generals Daily Puzzles|https://papergenerals.com/puzzles|
 |Which is AI ? |https://www.whichisai.com/|
 |Which face is real ? | https://www.whichfaceisreal.com |
