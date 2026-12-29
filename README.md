@@ -29,3 +29,4 @@ List of awesome games playable online in less than 30 min
 |Timeline| https://wikitrivia.tomjwatson.com/|
 |Which is AI ? |https://www.whichisai.com/|
 |Which face is real ? | https://www.whichfaceisreal.com |
+|Rungaroo| https://www.rungaroo.com/?utm_source=github_bmaggi&utm_medium=directory&utm_campaign=rg_b4|
